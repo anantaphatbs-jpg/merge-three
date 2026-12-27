@@ -1,0 +1,13 @@
+{
+  "name": "merge-three",
+  "version": "1.0.0",
+  "description": "Merge three sorted arrays (two ascending, one descending) into one ascending array without using any sort function",
+  "scripts": {
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
