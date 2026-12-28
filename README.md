@@ -44,3 +44,7 @@ npx tsc --noEmit
 
 - `src/merge.ts` contains `merge`, `mergeTwo` and `reverseList`.
 - `src/merge.test.ts` contains the unit tests (Vitest).
+
+## AI assistance disclosure
+
+I designed the algorithm and wrote the logic of `mergeTwo`, `reverseList` and `merge` myself, and I chose the edge cases for the unit tests. I used Claude (an AI assistant) only for fixing syntax errors, setting up the project (TypeScript and Vitest), writing the README, and uploading the code to GitHub.
